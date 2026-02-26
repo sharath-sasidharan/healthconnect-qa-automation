@@ -1,0 +1,89 @@
+{
+  "baseURL": "http://18.142.250.249:5000",
+  "timeout": 30000,
+  "actionTimeout": 10000,
+  "navigationTimeout": 30000,
+  "credentials": {
+    "patient": {
+      "email": "john.doe@example.com",
+      "password": "password123"
+    },
+    "doctor": {
+      "email": "sarah.smith@healthcare.com",
+      "password": "Test@123"
+    }
+  },
+  "testData": {
+    "minPasswordLength": 6,
+    "defaultWaitTime": 2000,
+    "screenshotOnFailure": true,
+    "videoOnFailure": true,
+    "defaultPassword": "Test@123",
+    "defaultConfirmPassword": "Test@123",
+    "defaultFirstName": "Test",
+    "defaultLastName": "User",
+    "defaultPhone": "9876543210",
+    "defaultGender": "Male",
+    "defaultDateOfBirth": "1990-01-15"
+  },
+  "specialties": [
+    "Cardiology",
+    "Neurology",
+    "Gynecology",
+    "Psychiatry",
+    "Dermatology",
+    "Orthopedics",
+    "Pediatrics",
+    "General Medicine"
+  ],
+  "genders": [
+    "Male",
+    "Female",
+    "Other"
+  ],
+  "qualifications": [
+    "MD",
+    "MBBS",
+    "MS",
+    "DM",
+    "PhD"
+  ],
+  "paymentMethods": [
+    "Credit Card",
+    "Debit Card",
+    "Net Banking",
+    "UPI"
+  ],
+  "recordTypes": [
+    "Lab Report",
+    "Prescription",
+    "Scan",
+    "Medical History"
+  ],
+  "cardData": {
+    "validCard": {
+      "cardNumber": "4111111111111111",
+      "cardHolderName": "JOHN DOE",
+      "expiryMonth": "12",
+      "cvv": "123"
+    },
+    "validDebitCard": {
+      "cardNumber": "4111111111111111",
+      "cardHolderName": "JANE DOE",
+      "expiryMonth": "06",
+      "cvv": "456"
+    },
+    "invalidCard": {
+      "cardNumber": "1234567890123456",
+      "cardHolderName": "JOHN DOE",
+      "expiryMonth": "12",
+      "cvv": "123"
+    },
+    "expiredCard": {
+      "cardNumber": "4111111111111111",
+      "cardHolderName": "JOHN DOE",
+      "expiryMonth": "01",
+      "cvv": "123"
+    }
+  }
+}

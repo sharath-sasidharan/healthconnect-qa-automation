@@ -1,0 +1,36 @@
+Suite ID,Suite Name,Test ID,Test Case Name,Spec File,Priority
+Auth,Login,SAN_LOGIN_001,Patient login with valid credentials (sign-up then login),tests/auth/login.spec.js,High
+Auth,Login,SAN_LOGIN_002,Doctor login with valid credentials (sign-up then login),tests/auth/login.spec.js,High
+Auth,Login,SAN_LOGIN_003,Login with invalid credentials,tests/auth/login.spec.js,High
+Auth,Login,SAN_LOGIN_004,Login with empty email/password,tests/auth/login.spec.js,Medium
+Reg-P,Patient Registration,SAN_PR_001,Register new patient with all valid data,tests/patient/patientRegistration.spec.js,High
+Reg-P,Patient Registration,SAN_PR_002,Patient registration with existing email,tests/patient/patientRegistration.spec.js,Medium
+Reg-P,Patient Registration,SAN_PR_003,Patient registration with password mismatch,tests/patient/patientRegistration.spec.js,Medium
+Reg-P,Patient Registration,SAN_PR_004,Patient registration with invalid email format,tests/patient/patientRegistration.spec.js,Medium
+Reg-P,Patient Registration,SAN_PR_005,Patient registration with password < 6 characters,tests/patient/patientRegistration.spec.js,Medium
+Reg-D,Doctor Registration,SAN_DR_001,Register new doctor with all valid data including specialty,tests/doctor/doctorRegistration.spec.js,High
+Reg-D,Doctor Registration,SAN_DR_002,Doctor registration with missing specialty,tests/doctor/doctorRegistration.spec.js,Medium
+Reg-D,Doctor Registration,SAN_DR_003,Doctor registration with invalid license number,tests/doctor/doctorRegistration.spec.js,Medium
+Reg-D,Doctor Registration,SAN_DR_004,Doctor registration with negative consultation fee,tests/doctor/doctorRegistration.spec.js,Medium
+Reg-D,Doctor Registration,SAN_DR_005,Doctor registration with existing email,tests/doctor/doctorRegistration.spec.js,Medium
+Appt,Appointment Booking,SAN_AB_001,Book appointment with valid date and reason,tests/appointment/bookAppointment.spec.js,High
+Appt,Appointment Booking,SAN_AB_002,Book appointment with future date,tests/appointment/bookAppointment.spec.js,High
+Appt,Appointment Booking,SAN_AB_003,Attempt to book appointment with past date,tests/appointment/bookAppointment.spec.js,Medium
+Appt,Appointment Booking,SAN_AB_004,Book appointment without selecting date,tests/appointment/bookAppointment.spec.js,Medium
+Appt,Appointment Booking,SAN_AB_005,Book appointment without reason for visit,tests/appointment/bookAppointment.spec.js,Medium
+Appt,Appointment Booking,SAN_AB_006,Book multiple appointments with same doctor,tests/appointment/bookAppointment.spec.js,Medium
+Appt,View Appointments,SAN_VA_001,View all appointments,tests/appointment/viewAppointments.spec.js,High
+Appt,View Appointments,SAN_VA_002,Filter appointments by status (Scheduled),tests/appointment/viewAppointments.spec.js,Medium
+Appt,View Appointments,SAN_VA_003,Cancel a scheduled appointment,tests/appointment/viewAppointments.spec.js,Medium
+Search,Doctor Search,SAN_DS_001,Search doctors without any filters,tests/search/doctorSearch.spec.js,High
+Search,Doctor Search,SAN_DS_002,Filter doctors by specialty,tests/search/doctorSearch.spec.js,High
+Search,Doctor Search,SAN_DS_003,Search doctors by name,tests/search/doctorSearch.spec.js,Medium
+Search,Doctor Search,SAN_DS_004,Filter doctors by city,tests/search/doctorSearch.spec.js,Medium
+Pay,Payment Processing,SAN_PAY_001,Payment with valid credit card details,tests/payment/paymentProcessing.spec.js,High
+Pay,Payment Processing,SAN_PAY_002,Payment with debit card,tests/payment/paymentProcessing.spec.js,High
+Pay,Payment Processing,SAN_PAY_003,Payment with invalid card number,tests/payment/paymentProcessing.spec.js,Medium
+Pay,Payment Processing,SAN_PAY_004,Payment with expired card,tests/payment/paymentProcessing.spec.js,Medium
+Pay,Payment Processing,SAN_PAY_005,Cancel payment and return to appointments,tests/payment/paymentProcessing.spec.js,Medium
+Records,Medical Records,SAN_MR_001,View all medical records,tests/records/medicalRecords.spec.js,High
+Records,Medical Records,SAN_MR_002,Filter records by type (Lab Reports),tests/records/medicalRecords.spec.js,Medium
+Records,Medical Records,SAN_MR_003,Delete a medical record,tests/records/medicalRecords.spec.js,Medium

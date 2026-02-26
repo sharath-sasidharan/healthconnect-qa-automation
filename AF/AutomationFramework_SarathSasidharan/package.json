@@ -1,0 +1,60 @@
+{
+  "name": "healthconnect-automation",
+  "version": "1.0.0",
+  "description": "HealthConnect QA Automation Framework - Comprehensive test automation suite for telemedicine platform",
+  "main": "index.js",
+  "config": {
+    "baseURL": "http://18.142.250.249:5000"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:patient": "playwright test tests/patient",
+    "test:doctor": "playwright test tests/doctor",
+    "test:auth": "playwright test tests/auth",
+    "test:search": "playwright test tests/search",
+    "test:appointment": "playwright test tests/appointment",
+    "test:payment": "playwright test tests/payment",
+    "test:records": "playwright test tests/records",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:safari": "playwright test --project=webkit",
+    "test:debug": "playwright test --debug",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:critical": "playwright test --grep @critical",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:negative": "playwright test --grep @negative",
+    "report": "playwright show-report reports/html-report",
+    "install:browsers": "playwright install",
+    "allure:clear": "node scripts/clear-allure-results.js",
+    "allure:metadata": "node scripts/allure-metadata.js",
+    "allure:generate": "npx allure-commandline@2.34.0 generate allure-results -o allure-report --clean",
+    "allure:open": "npx allure-commandline@2.34.0 open allure-report",
+    "allure:save-history": "node scripts/save-allure-history.js",
+    "allure:run": "node scripts/clear-allure-results.js && playwright test && node scripts/allure-metadata.js && npx allure-commandline@2.34.0 generate allure-results -o allure-report --clean && node scripts/save-allure-history.js",
+    "allure:run:auth": "node scripts/clear-allure-results.js && playwright test tests/auth/login.spec.js --project=chromium && node scripts/allure-metadata.js && npx allure-commandline@2.34.0 generate allure-results -o allure-report --clean && node scripts/save-allure-history.js"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "qa",
+    "testing",
+    "healthconnect",
+    "telemedicine"
+  ],
+  "author": "Sarath Sasidharan",
+  "license": "MIT",
+  "devDependencies": {
+    "@faker-js/faker": "^10.2.0",
+    "@playwright/test": "^1.58.1",
+    "allure-playwright": "^3.4.5",
+    "md-to-pdf": "^5.2.5",
+    "winston": "^3.19.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

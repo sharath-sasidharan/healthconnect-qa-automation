@@ -1,0 +1,27 @@
+{
+  "validAppointment": {
+    "date": "2026-02-20",
+    "reason": "Routine checkup",
+    "notes": "Regular health checkup appointment"
+  },
+  "appointmentWithNotes": {
+    "date": "2026-02-21",
+    "reason": "Follow-up consultation",
+    "notes": "Following up on previous treatment. Experiencing mild symptoms."
+  },
+  "appointmentWithoutNotes": {
+    "date": "2026-02-22",
+    "reason": "General health check",
+    "notes": ""
+  },
+  "pastDateAppointment": {
+    "date": "2025-01-01",
+    "reason": "Test appointment",
+    "notes": "This should fail validation"
+  },
+  "futureDateAppointment": {
+    "date": "2027-12-31",
+    "reason": "Future appointment",
+    "notes": "Appointment far in the future"
+  }
+}

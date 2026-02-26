@@ -1,0 +1,37 @@
+{
+  "validPatient": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@test.com",
+    "password": "Test@123",
+    "confirmPassword": "Test@123",
+    "phone": "9876543210",
+    "gender": "Male",
+    "dateOfBirth": "1990-01-15",
+    "role": "Patient"
+  },
+  "existingPatient": {
+    "email": "john.doe@example.com",
+    "password": "password123"
+  },
+  "invalidPatient": {
+    "firstName": "",
+    "lastName": "",
+    "email": "invalid-email",
+    "password": "123",
+    "confirmPassword": "456",
+    "phone": "123",
+    "gender": "",
+    "dateOfBirth": ""
+  },
+  "patientWithSpecialChars": {
+    "firstName": "John's",
+    "lastName": "O'Brien",
+    "email": "john.obrien@test.com",
+    "password": "Test@123",
+    "confirmPassword": "Test@123",
+    "phone": "555-0123",
+    "gender": "Male",
+    "dateOfBirth": "1990-01-15"
+  }
+}
